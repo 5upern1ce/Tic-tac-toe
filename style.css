@@ -1,0 +1,25 @@
+div {
+	text-align: center;
+	font-size: larger;
+	font-size: 30px;
+}
+
+.container {
+	display: grid;
+	grid-template-columns: auto auto auto;
+	padding: 10px;
+}
+
+.container div {
+	background-color: #f1f1f1;
+	border: 1px solid black;
+	padding: 10px;
+	width: 33%;
+	height: 33%;
+}
+
+.playarea div {
+	min-width: 500px;
+	height: 250px;
+	width: auto;
+}
